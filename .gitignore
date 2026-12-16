@@ -2,7 +2,7 @@
 /dist/
 /target/
 /EyeBreak-public/
-/release/
+/release/*.exe
 .env
 .env.*
 *.pem
